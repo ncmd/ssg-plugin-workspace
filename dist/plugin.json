@@ -1,0 +1,20 @@
+{
+  "id": "workspace",
+  "version": "0.1.1",
+  "name": "Workspace",
+  "description": "Monorepo manager for SigmaShake — projects, health, run scripts, edit, distribution, platform parity matrix.",
+  "entry": "index.html",
+  "artifact_url": "__FILL_ME_IN__",
+  "artifact_sha256": "3eadf08bc55d877709bc5eba66e0e891b64cf1693d093af91d87f3d4ffb327e9",
+  "artifact_signature": "225150ecc32a7975226f3a9b6b236abd5aba0b168e14cae4e67a51489ace93d002c8bf969a7f9d3a65d4314aa37de7f5a44295d35a639756ac3fa81489cdd204",
+  "signing_fingerprint": "302a300506032b6570032100fa27b2eba3b238546c2c6bb48358f6e376cf31c80ab23d4215cacfabfc6dbd55",
+  "min_ssg_version": "0.29.94",
+  "nav": [
+    {
+      "label": "Workspace",
+      "path": "/plugins/workspace/",
+      "section": "tools",
+      "order": 20
+    }
+  ]
+}
